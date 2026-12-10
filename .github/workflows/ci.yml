@@ -7,8 +7,7 @@ on:
       - "**/*.nix"
       - "flake.lock"
       - "home/mise/config.toml"
-      - ".github/workflows/actions.lock"
-      - ".github/workflows/ci.yml"
+      - ".github/workflows/**"
 
 permissions: {}
 
@@ -78,6 +77,8 @@ jobs:
         uses: DeterminateSystems/nix-installer-action@v23
 
       - name: Install changed pinned mise tools
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
         run: |
           MISE_STORE_PATH="$(nix build --no-link --print-out-paths '.#darwinConfigurations.default.pkgs.mise')"
           export MISE_BIN="$MISE_STORE_PATH/bin/mise"
