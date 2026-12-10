@@ -62,4 +62,5 @@ vim.lsp.enable({
   'rust_analyzer',
   'terraformls',
   'ts_ls',
+  'zizmor',
 })
