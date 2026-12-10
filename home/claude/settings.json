@@ -184,6 +184,5 @@
   "inputNeededNotifEnabled": false,
   "agentPushNotifEnabled": true,
   "skipAutoPermissionPrompt": true,
-  "voiceEnabled": false,
-  "advisorModel": "opus"
+  "voiceEnabled": false
 }
