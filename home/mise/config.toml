@@ -5,6 +5,7 @@
 "github:sivchari/golance" = "0.7.23"
 "github:k1LoW/mo" = "v1.8.2"
 "github:rin2yh/im-alter" = "v0.1.0"
+"github:zizmorcore/zizmor" = "1.33.1"
 node = "latest"
 "npm:ccusage" = "latest"
 "npm:textlint" = "16.1.4"
