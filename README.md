@@ -28,6 +28,13 @@ nix run .#switch   # Apply nix-darwin + home-manager configuration (mise 等の�
 nix run .#tools           # Install development tools (mise install)
 ```
 
+Git の name / email はリポジトリで管理しないので、マシンごとに `~/.gitconfig.local` を作ってください。
+
+```bash
+git config --file ~/.gitconfig.local user.name "Your Name"
+git config --file ~/.gitconfig.local user.email "you@example.com"
+```
+
 ### Other flake apps
 
 ```bash

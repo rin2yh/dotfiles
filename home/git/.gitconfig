@@ -1,6 +1,6 @@
-[user]
-	name = rin2yh
-	email = hyuki749@gmail.com
+# name / email はマシンごとに ~/.gitconfig.local に書く（リポジトリでは管理しない）
+[include]
+	path = ~/.gitconfig.local
 [url "git@github.com:uzuPJ/"]
 	insteadOf = https://github.com/uzuPJ/　
 [alias]
