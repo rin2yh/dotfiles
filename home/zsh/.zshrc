@@ -29,9 +29,9 @@ alias g="git"
 alias dc="docker-compose"
 alias mtr="mise t r"
 alias m="mise"
-# init.lua ではなく --cmd で設定する。設定ファイル（sysinit.vim / $VIMINIT /
-# init.lua / .nvim.lua）は UI 接続後に読まれ（:h startup の手順 5 と 8）、
-# 既定配色での最初の描画に間に合わないため。
+# init.lua に書かないのは、設定ファイル（sysinit.vim / $VIMINIT / init.lua /
+# .nvim.lua）が UI 接続後に読まれ（:h startup の手順 5 と 8）、既定配色での
+# 最初の描画に間に合わないため。
 alias nvim="nvim --cmd 'hi Normal guibg=NONE'"
 alias n="nvim ."
 alias lg="lazygit"
