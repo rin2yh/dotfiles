@@ -16,3 +16,7 @@
 
 # npx で都度取得するのでリポジトリには置かない
 node_modules/
+
+# Claude Code がスキルの同期・削除時に自動生成する
+home/claude/skills/.trash/
+home/claude/skills/synced/
