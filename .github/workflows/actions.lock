@@ -6,6 +6,10 @@ workflows:
     '.github/workflows/ci.yml':
         - 'actions/checkout@v7.0.1'
         - 'determinatesystems/nix-installer-action@v23'
+    '.github/workflows/nvim-startup.yml':
+        - 'actions/checkout@v7.0.1'
+        - 'determinatesystems/nix-installer-action@v23'
+        - 'marocchino/sticky-pull-request-comment@v3.0.5'
     '.github/workflows/zsh-startup.yml':
         - 'actions/checkout@v7.0.1'
         - 'determinatesystems/nix-installer-action@v23'

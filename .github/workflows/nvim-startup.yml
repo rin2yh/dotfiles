@@ -1,0 +1,53 @@
+name: nvim startup
+
+on:
+  pull_request:
+    branches: [for-business]
+    # nvim本体（nixpkgs）とその設定、計測スクリプトに関係する変更だけ計測する
+    paths:
+      - "flake.lock"
+      - "home/home.nix"
+      - "home/nvim/**"
+      - ".github/nvim-startup/**"
+      - ".github/workflows/nvim-startup.yml"
+
+permissions: {}
+
+concurrency:
+  group: nvim-startup-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  bench:
+    name: Measure nvim startup time
+    runs-on: macos-26
+    timeout-minutes: 30
+    permissions:
+      contents: read # checkout のみ
+      pull-requests: write # 計測結果のコメント
+    steps:
+      - uses: actions/checkout@v7.0.1
+        with:
+          persist-credentials: false
+          path: head
+
+      - uses: actions/checkout@v7.0.1
+        with:
+          persist-credentials: false
+          ref: ${{ github.event.pull_request.base.sha }}
+          path: base
+
+      - name: Install Nix
+        uses: DeterminateSystems/nix-installer-action@v23
+
+      - name: Measure
+        run: |
+          zsh head/.github/nvim-startup/bench.zsh base head 30 | tee "$RUNNER_TEMP/report.md" >> "$GITHUB_STEP_SUMMARY"
+
+      - name: Comment on PR
+        # Dependabot の PR では GITHUB_TOKEN が読み取り専用になり、コメントできない
+        if: github.actor != 'dependabot[bot]'
+        uses: marocchino/sticky-pull-request-comment@v3.0.5
+        with:
+          header: nvim-startup-bench
+          path: ${{ runner.temp }}/report.md
