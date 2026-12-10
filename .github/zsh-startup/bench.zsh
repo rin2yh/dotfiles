@@ -52,6 +52,12 @@ activate() {
   sudo mkdir -p /etc/profiles/per-user ${dotfiles_dir:h}
   sudo ln -sfn ${sys[$name]:A}/etc/profiles/per-user/$user /etc/profiles/per-user/$USER
   sudo ln -sfn $dirs[$name] $dotfiles_dir
+  # 直前の設定にだけあるリンクが残らないよう、先に外す
+  if [[ -n $current ]]; then
+    for f in ${home[$current]:?}/**/*(D@); do
+      rm -f -- $HOME/${f#$home[$current]/}
+    done
+  fi
   # home-manager が張るリンクをすべて再現する
   for f in ${home[$name]:?}/**/*(D@); do
     target=$HOME/${f#$home[$name]/}
