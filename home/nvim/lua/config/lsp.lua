@@ -58,6 +58,7 @@ vim.lsp.enable({
   'emmet_language_server',
   'gopls',
   'lua_ls',
+  'mise',
   'nixd',
   'rust_analyzer',
   'terraformls',
