@@ -11,6 +11,7 @@ node = "latest"
 "npm:textlint-rule-prh" = "6.1.1"
 "npm:textlint-rule-preset-ja-technical-writing" = "12.0.2"
 opencode = "latest"
+antigravity-cli = "latest"
 
 [settings]
 idiomatic_version_file_enable_tools = ["node"]
