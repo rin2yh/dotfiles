@@ -29,6 +29,9 @@ alias g="git"
 alias dc="docker-compose"
 alias mtr="mise t r"
 alias m="mise"
+# Neovim は init.lua より前に既定 colorscheme の不透明な背景で画面を描くため、
+# 透過の tokyonight が当たるまで一瞬色が変わる。--cmd で先に背景を外しておく。
+alias nvim="nvim --cmd 'hi Normal guibg=NONE'"
 alias n="nvim ."
 alias lg="lazygit"
 alias ld="lazydocker"
