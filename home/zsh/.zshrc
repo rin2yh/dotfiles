@@ -29,11 +29,9 @@ alias g="git"
 alias dc="docker-compose"
 alias mtr="mise t r"
 alias m="mise"
-# Neovim は UI 接続時に既定 colorscheme の不透明な背景（#14161b）で画面を描くため、
-# 透過の tokyonight が当たるまで一瞬色が変わる。--cmd で先に背景を外しておく。
-# init.lua に書かない理由: sysinit.vim / $VIMINIT / init.lua / .nvim.lua はすべて
-# UI 接続の後に読まれ（:h startup の手順 5 と 8）、最初の描画に間に合わない。
-# UI 接続より前に実行できるのはコマンドライン引数の --cmd だけ。
+# init.lua ではなく --cmd で設定する。設定ファイル（sysinit.vim / $VIMINIT /
+# init.lua / .nvim.lua）は UI 接続後に読まれ（:h startup の手順 5 と 8）、
+# 既定配色での最初の描画に間に合わないため。
 alias nvim="nvim --cmd 'hi Normal guibg=NONE'"
 alias n="nvim ."
 alias lg="lazygit"
