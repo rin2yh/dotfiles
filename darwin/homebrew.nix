@@ -35,6 +35,7 @@
       "notion"
       "orbstack"
       "raycast"
+      "rex-app"
       "slack"
     ];
   };
