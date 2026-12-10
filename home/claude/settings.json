@@ -143,7 +143,8 @@
     "meta-skills@rin2yh-plugins": true,
     "document-skills@anthropic-agent-skills": true,
     "nvidia-blog-review@3shake-plugins": true,
-    "skill-spector@3shake-plugins": true
+    "skill-spector@3shake-plugins": true,
+    "yomiyasu@yomiyasu": true
   },
   "extraKnownMarketplaces": {
     "3shake-plugins": {
@@ -163,6 +164,12 @@
         "source": "github",
         "repo": "rin2yh/claude-code-plugins"
       }
+    },
+    "yomiyasu": {
+      "source": {
+        "source": "github",
+        "repo": "nanaism/yomiyasu"
+      }
     }
   },
   "language": "日本語",
@@ -170,6 +177,7 @@
   "showClearContextOnPlanAccept": true,
   "autoUpdatesChannel": "latest",
   "tui": "fullscreen",
+  "autoMemoryEnabled": false,
   "skipDangerousModePermissionPrompt": true,
   "skipWorkflowUsageWarning": true,
   "preferredNotifChannel": "ghostty",
