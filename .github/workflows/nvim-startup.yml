@@ -45,6 +45,8 @@ jobs:
           zsh head/.github/nvim-startup/bench.zsh base head 30 | tee "$RUNNER_TEMP/report.md" >> "$GITHUB_STEP_SUMMARY"
 
       - name: Comment on PR
+        # Dependabot の PR では GITHUB_TOKEN が読み取り専用になり、コメントできない
+        if: github.actor != 'dependabot[bot]'
         uses: marocchino/sticky-pull-request-comment@v3.0.5
         with:
           header: nvim-startup-bench
