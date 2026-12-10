@@ -1,9 +1,5 @@
 {
   "plugins": {
-    "lazygit.nvim": {
-      "rev": "8557434b285217fd0e284da252638567cebb3240",
-      "src": "https://github.com/kdheepak/lazygit.nvim"
-    },
     "marp.nvim": {
       "rev": "695a1174024dc063523cc4e54dcab65ca3ebce69",
       "src": "https://github.com/nwiizo/marp.nvim"
