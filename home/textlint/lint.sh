@@ -18,4 +18,11 @@ for pkg in textlint-rule-prh textlint-rule-preset-ja-technical-writing; do
 done
 export NODE_PATH
 
-exec textlint --config "$DIR/.textlintrc.json" --format compact "$@"
+# aube で入れた textlint の bin は NODE_PATH を自分の場所で上書きする。
+# ルールが見えなくなるので、bin を通さず node で本体を直接起動する。
+prefix=$(mise where npm:textlint)
+for entry in "$prefix/node_modules/textlint/bin/textlint.js" "$prefix/lib/node_modules/textlint/bin/textlint.js"; do
+  [ -f "$entry" ] && break
+done
+
+exec node "$entry" --config "$DIR/.textlintrc.json" --format compact "$@"
