@@ -7,8 +7,3 @@
 - Do not edit `actions.lock` by hand; regenerate it with `gh actions-lock`.
 - Renovate's `github-actions` manager is disabled because it updates workflow references without regenerating `actions.lock`. Update Action versions and the lockfile together by hand.
 - Workflow files can differ between `main` and `for-business`. Verify and update the lockfile on the branch being changed.
-
-## Claude Code settings
-
-- Do not commit `pluginConfigs` in `home/claude/settings.json`. It holds per-machine plugin options, and `~/.claude/settings.json` is a symlink to this file, so the options stay as an uncommitted local change.
-- When committing other changes to that file, stage them with `git add -p` and leave the `pluginConfigs` hunk unstaged.
