@@ -63,4 +63,5 @@ vim.lsp.enable({
   'ocamllsp',
   'terraformls',
   'ts_ls',
+  'zizmor',
 })
