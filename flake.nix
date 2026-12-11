@@ -2,7 +2,6 @@
   description = "Home Manager configuration";
 
   inputs = {
-    # Specify the source of Home Manager and Nixpkgs.
     nixpkgs.url = "github:nixos/nixpkgs/nixpkgs-unstable";
     home-manager = {
       url = "github:nix-community/home-manager";
@@ -88,7 +87,6 @@
             ''}";
           };
 
-          # mise app に依存する。mise を入れてから、mise が管理するツールを入れる。
           tools = {
             type = "app";
             program = "${pkgs.writeShellScript "tools" ''
