@@ -80,8 +80,8 @@ jobs:
         env:
           GITHUB_TOKEN: ${{ github.token }}
         run: |
-          MISE_STORE_PATH="$(nix build --no-link --print-out-paths '.#darwinConfigurations.default.pkgs.mise')"
-          export MISE_BIN="$MISE_STORE_PATH/bin/mise"
+          nix run .#mise
+          export MISE_BIN="$HOME/.local/bin/mise"
           python3 - <<'PY'
           import re
           import subprocess
