@@ -26,5 +26,5 @@ cat <<EOF
     cd "$DOTFILES_DIR"
     exec zsh -l              # Reload PATH after installing Nix
     nix run .#switch   # Apply nix-darwin + home-manager configuration
-    nix run .#tools           # Install development tools (mise install)
+    nix run .#tools           # Install mise via its official installer, then run mise install
 EOF

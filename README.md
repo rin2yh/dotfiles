@@ -24,13 +24,14 @@ Then apply the configuration via flake apps:
 
 ```bash
 exec zsh -l              # Nix を PATH に反映
-nix run .#switch   # Apply nix-darwin + home-manager configuration (mise 等のパッケージもここで入る)
-nix run .#tools           # Install development tools (mise install)
+nix run .#switch   # Apply nix-darwin + home-manager configuration
+nix run .#tools           # Install mise via its official installer, then run mise install
 ```
 
 ### Other flake apps
 
 ```bash
+nix run .#mise            # Install mise to ~/.local/bin via https://mise.run (skips if present)
 nix run .#clean           # nh clean all --keep-since 30d --keep-one
 ```
 

@@ -42,7 +42,6 @@ in
     lazydocker
     lazygit
     lua-language-server
-    mise
     neovim
     nixd
     nixfmt
