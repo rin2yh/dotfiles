@@ -109,6 +109,10 @@
           DSDontWriteNetworkStores = true;
           DSDontWriteUSBStores = true;
         };
+        # Rex: init.lua has no font setting; the default size lives in app defaults
+        "com.superlogical.rex" = {
+          "Workspace.terminalFontPointSize" = 18.0;
+        };
       };
     };
   };
