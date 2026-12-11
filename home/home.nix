@@ -111,10 +111,6 @@ in
     # EDITOR = "emacs";
   };
 
-  home.activation.claudeCodeNotifier = lib.hm.dag.entryAfter [ "linkGeneration" ] ''
-    ${pkgs.bash}/bin/bash "${dotfiles}/claude/setup-notifier.sh" "${dotfiles}/claude/hooks/notify.applescript"
-  '';
-
   programs.nh = {
     enable = true;
     flake = dotfilesDir;
