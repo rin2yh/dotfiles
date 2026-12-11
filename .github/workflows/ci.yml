@@ -65,8 +65,8 @@ jobs:
         env:
           GITHUB_TOKEN: ${{ github.token }}
         run: |
-          MISE_STORE_PATH="$(nix eval --raw .#darwinConfigurations.default.pkgs.mise.outPath)"
-          export MISE_BIN="$MISE_STORE_PATH/bin/mise"
+          nix run .#mise
+          export MISE_BIN="$HOME/.local/bin/mise"
           python3 - <<'PY'
           import os
           import re

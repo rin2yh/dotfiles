@@ -2,7 +2,6 @@
   description = "Home Manager configuration";
 
   inputs = {
-    # Specify the source of Home Manager and Nixpkgs.
     nixpkgs.url = "github:nixos/nixpkgs/nixpkgs-unstable";
     home-manager = {
       url = "github:nix-community/home-manager";
@@ -72,10 +71,28 @@
             ''}";
           };
 
+          # mise は nixpkgs の更新を待たずに上げられるよう、公式インストーラで入れる。
+          # nixpkgs 版は native-tls でビルドされ、TLS 1.3 のみのサーバに接続できない時期があった。
+          mise = {
+            type = "app";
+            program = "${pkgs.writeShellScript "install-mise" ''
+              set -euo pipefail
+              mise_bin="''${MISE_INSTALL_PATH:-$HOME/.local/bin/mise}"
+              if [ -x "$mise_bin" ]; then
+                echo "==> mise is already installed: $("$mise_bin" --version)"
+                exit 0
+              fi
+              echo "==> Installing mise to $mise_bin..."
+              ${pkgs.curl}/bin/curl -fsSL https://mise.run | MISE_INSTALL_PATH="$mise_bin" /bin/sh
+            ''}";
+          };
+
           tools = {
             type = "app";
             program = "${pkgs.writeShellScript "tools" ''
-              exec ${pkgs.mise}/bin/mise install
+              set -euo pipefail
+              ${self.apps.aarch64-darwin.mise.program}
+              exec "''${MISE_INSTALL_PATH:-$HOME/.local/bin/mise}" install
             ''}";
           };
 
