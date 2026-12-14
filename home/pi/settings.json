@@ -1,0 +1,6 @@
+{
+  "defaultProvider": "sakura",
+  "defaultModel": "gpt-oss-120b",
+  "defaultThinkingLevel": "low",
+  "lastChangelogVersion": "1.8.0"
+}

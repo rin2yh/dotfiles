@@ -1,0 +1,105 @@
+{
+  "providers": {
+    "sakura": {
+      "baseUrl": "https://api.ai.sakura.ad.jp/v1",
+      "api": "openai-completions",
+      "apiKey": "$SAKURA_AI_ENGINE_API_KEY",
+      "compat": {
+        "maxTokensField": "max_tokens",
+        "supportsDeveloperRole": false,
+        "supportsStore": false
+      },
+      "models": [
+        {
+          "id": "gpt-oss-120b",
+          "name": "GPT-OSS 120B (Sakura AI Engine)",
+          "input": [
+            "text"
+          ],
+          "reasoning": true,
+          "thinkingLevelMap": {
+            "off": null,
+            "minimal": null
+          },
+          "contextWindow": 131072,
+          "maxTokens": 32000
+        },
+        {
+          "id": "preview/gemma-4-31B-it",
+          "input": [
+            "text",
+            "image"
+          ],
+          "reasoning": true,
+          "thinkingLevelMap": {
+            "minimal": null
+          },
+          "contextWindow": 262144,
+          "maxTokens": 32000
+        },
+        {
+          "id": "preview/Qwen3.6-35B-A3B",
+          "input": [
+            "text",
+            "image"
+          ],
+          "reasoning": true,
+          "thinkingLevelMap": {
+            "minimal": null,
+            "off": "none"
+          },
+          "contextWindow": 262144,
+          "maxTokens": 32000
+        },
+        {
+          "id": "preview/Kimi-K2.7-Code",
+          "input": [
+            "text",
+            "image"
+          ],
+          "reasoning": true,
+          "thinkingLevelMap": {
+            "minimal": null,
+            "off": null
+          },
+          "contextWindow": 262144,
+          "maxTokens": 32000,
+          "compat": {
+            "supportsReasoningEffort": false
+          }
+        },
+        {
+          "id": "preview/GLM-5.3-Flash",
+          "input": [
+            "text",
+            "image"
+          ],
+          "reasoning": true,
+          "thinkingLevelMap": {
+            "minimal": null,
+            "off": null
+          },
+          "contextWindow": 1048575,
+          "maxTokens": 32000,
+          "compat": {
+            "supportsReasoningEffort": false
+          }
+        },
+        {
+          "id": "preview/DeepSeek-V4.1-Flash-1017",
+          "input": [
+            "text",
+            "image"
+          ],
+          "reasoning": true,
+          "thinkingLevelMap": {
+            "minimal": null,
+            "off": "none"
+          },
+          "contextWindow": 1048575,
+          "maxTokens": 32000
+        }
+      ]
+    }
+  }
+}

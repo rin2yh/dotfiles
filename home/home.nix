@@ -81,6 +81,13 @@ in
     ".claude/rules".source = config.lib.file.mkOutOfStoreSymlink "${dotfiles}/claude/rules";
     ".claude/skills".source = config.lib.file.mkOutOfStoreSymlink "${dotfiles}/claude/skills";
     ".claude/hooks".source = config.lib.file.mkOutOfStoreSymlink "${dotfiles}/claude/hooks";
+
+    # Pi
+    ".pi/agent/models.json".source =
+      config.lib.file.mkOutOfStoreSymlink "${dotfiles}/pi/models.json";
+    ".pi/agent/settings.json".source =
+      config.lib.file.mkOutOfStoreSymlink "${dotfiles}/pi/settings.json";
+    ".pi/agent/models-store.json".text = "{}\n";
   };
 
   xdg.configFile = {

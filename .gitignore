@@ -4,6 +4,9 @@
 # Claude Code (managed by home/claude/)
 **/.claude/
 
+# Pi (managed by home/pi/)
+**/.pi/
+
 # Copilot
 /**/ide
 /**/logs
