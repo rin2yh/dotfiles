@@ -83,6 +83,8 @@ in
 
   xdg.configFile = {
     "git/ignore".source = config.lib.file.mkOutOfStoreSymlink "${dotfiles}/git/ignore";
+    "git/rin2yh.gitconfig".source =
+      config.lib.file.mkOutOfStoreSymlink "${dotfiles}/git/rin2yh.gitconfig";
     "mise/config.toml".source = config.lib.file.mkOutOfStoreSymlink "${dotfiles}/mise/config.toml";
     "nvim".source = config.lib.file.mkOutOfStoreSymlink "${dotfiles}/nvim";
     "starship.toml".source = config.lib.file.mkOutOfStoreSymlink "${dotfiles}/starship/starship.toml";

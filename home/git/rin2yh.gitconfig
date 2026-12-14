@@ -1,0 +1,4 @@
+# rin2yh のリポジトリで使う名義。.gitconfig の includeIf から読む
+[user]
+	name = rin2yh
+	email = 88963450+rin2yh@users.noreply.github.com

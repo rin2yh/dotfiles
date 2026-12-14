@@ -37,3 +37,8 @@
 	root = ~/workspace
 [push]
 	autoSetupRemote = true
+# rin2yh のリポジトリは公開するので、会社のメールではなく GitHub の noreply 名義でコミットする
+[includeIf "hasconfig:remote.*.url:git@github.com:rin2yh/**"]
+	path = ~/.config/git/rin2yh.gitconfig
+[includeIf "hasconfig:remote.*.url:https://github.com/rin2yh/**"]
+	path = ~/.config/git/rin2yh.gitconfig
