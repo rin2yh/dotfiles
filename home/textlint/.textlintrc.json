@@ -1,10 +1,22 @@
 {
   "rules": {
     "preset-ja-technical-writing": {
-      "sentence-length": { "max": 100 },
+      "sentence-length": {
+        "max": 100
+      },
       "no-exclamation-question-mark": false,
-      "ja-no-weak-phrase": false
+      "ja-no-weak-phrase": false,
+      "no-mix-dearu-desumasu": {
+        "preferInHeader": "",
+        "preferInBody": "ですます",
+        "preferInList": "ですます",
+        "strict": false
+      }
     },
-    "prh": { "rulePaths": ["./dict/ai-tone.yml"] }
+    "prh": {
+      "rulePaths": [
+        "./dict/ai-tone.yml"
+      ]
+    }
   }
 }
