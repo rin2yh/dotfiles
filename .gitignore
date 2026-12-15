@@ -3,6 +3,7 @@
 
 # Claude Code (managed by home/claude/)
 **/.claude/
+/home/claude/skills/synced/
 
 # Pi (managed by home/pi/)
 **/.pi/
