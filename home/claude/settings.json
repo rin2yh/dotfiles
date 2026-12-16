@@ -173,6 +173,11 @@
       "effortLevel": "medium"
     }
   },
+  "sandbox": {
+    "excludedCommands": [
+      "git push *"
+    ]
+  },
   "showClearContextOnPlanAccept": true,
   "autoUpdatesChannel": "latest",
   "tui": "fullscreen",
