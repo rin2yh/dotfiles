@@ -14,7 +14,7 @@ package.path = root .. "/lua/?/init.lua;" .. package.path
 require("rex_pack").setup({
   {
     "rin2yh/rex-plugins",
-    rev = "7465fd1894b3aef8cbc36bc8fc246d59ea37d21b",
+    rev = "2a1228dc86d923aaeef0dc7d41e8e25b3394efde",
     main = "pane_picker",
     opts = { open_key = "cmd+p" },
   },
