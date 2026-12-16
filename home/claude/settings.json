@@ -6,6 +6,7 @@
   "includeCoAuthoredBy": false,
   "permissions": {
     "allow": [
+      "mcp__claude_ai_Google_Calendar__respond_to_event",
       "Bash(go build:*)",
       "Bash(go test:*)",
       "Bash(go vet:*)",
@@ -72,7 +73,6 @@
     ],
     "defaultMode": "auto"
   },
-  "model": "opus",
   "hooks": {
     "Stop": [
       {
@@ -168,6 +168,11 @@
   },
   "language": "日本語",
   "effortLevel": "high",
+  "modelSettings": {
+    "claude-opus-5-5": {
+      "effortLevel": "medium"
+    }
+  },
   "showClearContextOnPlanAccept": true,
   "autoUpdatesChannel": "latest",
   "tui": "fullscreen",
