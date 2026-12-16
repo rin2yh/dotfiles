@@ -4,6 +4,7 @@
 # Claude Code (managed by home/claude/)
 **/.claude/
 /home/claude/skills/synced/
+/home/claude/skills/gh-official
 
 # Pi (managed by home/pi/)
 **/.pi/
