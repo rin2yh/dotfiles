@@ -1,6 +1,6 @@
 ---
 name: setup-github-cli-skills
-description: Claude Code と Codex で共用する GitHub CLI 公式スキルを導入・更新する。
+description: Claude Code と pi で共用する GitHub CLI 公式スキルを導入・更新する。
 ---
 
 初回導入時に実行する。既存のリンクがあれば参照先を確認し、不足分だけ作る。

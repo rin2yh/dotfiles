@@ -14,7 +14,6 @@ node = "latest"
 "npm:textlint" = "16.1.4"
 "npm:textlint-rule-prh" = "6.1.1"
 "npm:textlint-rule-preset-ja-technical-writing" = "12.1.0"
-"npm:@openai/codex" = "latest"
 "aqua:earendil-works/pi" = "latest"
 "npm:cf" = "latest"
 
