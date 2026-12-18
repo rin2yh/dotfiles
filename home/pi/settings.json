@@ -1,6 +1,22 @@
 {
   "defaultProvider": "sakura",
-  "defaultModel": "gpt-oss-120b",
-  "defaultThinkingLevel": "low",
-  "lastChangelogVersion": "1.8.0"
+  "defaultModel": "preview/Qwen3.6-35B-A3B",
+  "defaultThinkingLevel": "medium",
+  "lastChangelogVersion": "1.8.0",
+  "modelThinkingLevels": {
+    "sakura/preview/DeepSeek-V4.1-Flash-1017": "medium"
+  },
+  "treeFilterMode": "default",
+  "hideThinkingBlock": true,
+  "packages": [
+    "npm:one-code-extension"
+  ],
+  "outputPad": 0,
+  "extensions": [
+    "-builtin:tool-search",
+    "-builtin:mcp"
+  ],
+  "compaction": {
+    "keepRecentTokens": 0
+  }
 }
