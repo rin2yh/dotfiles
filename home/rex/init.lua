@@ -14,7 +14,7 @@ if not io.open(root) then
     "--filter=blob:none",
     "--branch",
     version,
-    "https://github.com/rin2yh/rex-plugins.git",
+    "git@github.com:rin2yh/rex-plugins.git",
     root,
   })
 end
@@ -22,14 +22,9 @@ package.path = root .. "/lua/?/init.lua;" .. package.path
 
 require("rex_pack").setup({
   {
-    "rin2yh/rex-plugins",
+    "git@github.com:rin2yh/rex-plugins.git",
     rev = version,
     main = "pane_picker",
     opts = { open_key = "cmd+p" },
-  },
-  {
-    "rin2yh/rex-plugins",
-    rev = version,
-    main = "codex_autoresume",
   },
 })
