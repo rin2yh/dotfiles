@@ -67,7 +67,12 @@
       "Edit(/etc/sudoers)",
       "Bash(git push --force:*)",
       "Bash(git push -f:*)",
-      "Bash(git reset:*)"
+      "Bash(git reset:*)",
+      "Bash(git clone *https://github.com/*)",
+      "Bash(git remote add *https://github.com/*)",
+      "Bash(git remote set-url *https://github.com/*)",
+      "Bash(gh auth setup-git*)",
+      "Bash(git *credential.helper*)"
     ],
     "defaultMode": "auto"
   },
