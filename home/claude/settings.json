@@ -146,7 +146,9 @@
     "example-skills@anthropic-agent-skills": true,
     "chrome-devtools-mcp@claude-plugins-official": true,
     "general-skills@rin2yh-plugins": true,
-    "document-skills@anthropic-agent-skills": true
+    "document-skills@anthropic-agent-skills": true,
+    "rex-shogun@rin2yh-plugins": true,
+    "yomiyasu@yomiyasu": true
   },
   "extraKnownMarketplaces": {
     "rin2yh-plugins": {
@@ -160,6 +162,12 @@
         "source": "github",
         "repo": "anthropics/skills"
       }
+    },
+    "yomiyasu": {
+      "source": {
+        "source": "github",
+        "repo": "nanaism/yomiyasu"
+      }
     }
   },
   "language": "日本語",
@@ -167,6 +175,7 @@
   "showClearContextOnPlanAccept": true,
   "autoUpdatesChannel": "latest",
   "tui": "fullscreen",
+  "autoMemoryEnabled": false,
   "skipDangerousModePermissionPrompt": true,
   "skipWorkflowUsageWarning": true,
   "inputNeededNotifEnabled": false,
