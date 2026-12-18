@@ -18,9 +18,10 @@ JSON
   gh skill install cli/cli gh-skill@v2.106.1 --dir "$bundle/skills"
   gh skill install github/gh-stack gh-stack@v0.3.0 --dir "$bundle/skills"
   gh skill install github/gh-actions-lock gh-actions-lock@v0.4.1 --dir "$bundle/skills"
+  gh skill install github/gh-pr-artifact gh-pr-artifact@v0.5.1 --dir "$bundle/skills"
 
   ln -s "$bundle" "$HOME/.claude/skills/gh-official"
-  for skill in gh gh-skill gh-stack gh-actions-lock; do
+  for skill in gh gh-skill gh-stack gh-actions-lock gh-pr-artifact; do
     ln -s "$bundle/skills/$skill" "$HOME/.agents/skills/$skill"
   done
 )
