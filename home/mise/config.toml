@@ -16,6 +16,7 @@ node = "latest"
 "npm:textlint-rule-preset-ja-technical-writing" = "12.1.0"
 "npm:@openai/codex" = "latest"
 "aqua:earendil-works/pi" = "latest"
+"npm:cf" = "latest"
 
 [settings]
 minimum_release_age = "7d"
