@@ -373,6 +373,11 @@ rules:
     specs:
       - from: 記事に纏めた
         to: 記事にまとめた
+  - expected: ただし
+    pattern: 但し
+    specs:
+      - from: 但し、例外がある
+        to: ただし、例外がある
   - expected: よくある
     pattern: 良くある
     specs:
