@@ -31,7 +31,7 @@ nix run .#tools           # Install mise via its official installer, then run mi
 ### Other flake apps
 
 ```bash
-nix run .#mise            # Install mise to ~/.local/bin via https://mise.run (skips if present)
+nix run .#mise            # Install mise to ~/.local/bin via https://mise.run (skips if present), then install its zsh completion
 nix run .#clean           # nh clean all --keep-since 30d --keep-one
 ```
 

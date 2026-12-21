@@ -41,6 +41,8 @@ alias ld="lazydocker"
 bindkey -v
 
 # load completion
+# nix run .#mise が置く補完関数（_mise）を読めるようにする
+fpath=(${XDG_DATA_HOME:-$HOME/.local/share}/zsh/site-functions $fpath)
 autoload -U compinit
 # skip the security check and dump regeneration if the dump was updated within 24 hours
 _zcompdump=(${ZDOTDIR:-$HOME}/.zcompdump(N.mh-24))
