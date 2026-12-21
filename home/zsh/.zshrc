@@ -75,6 +75,15 @@ source ~/.orbstack/shell/init.zsh 2>/dev/null || :
 # mise
 if command -v mise &>/dev/null; then
   eval "$(mise activate zsh --shims)"
+
+  # 補完スクリプトはキャッシュし、mise が更新されたときだけ作り直す
+  _mise_comp=${XDG_CACHE_HOME:-$HOME/.cache}/zsh/_mise
+  if [[ ! -s $_mise_comp || ${commands[mise]} -nt $_mise_comp ]]; then
+    mkdir -p ${_mise_comp:h}
+    mise completion zsh >| $_mise_comp
+  fi
+  source $_mise_comp
+  unset _mise_comp
 fi
 
 # tinygo completion (via tinygo-autocmpl; needs mise shims on PATH)
