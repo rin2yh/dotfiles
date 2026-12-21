@@ -10,7 +10,6 @@ on:
       - "!renovate.json"
       - "!bootstrap.sh"
       - "!home/claude/**"
-      - "!home/ghostty/**"
       - "!home/git/**"
       - "!home/nvim/**"
       - "!home/textlint/**"

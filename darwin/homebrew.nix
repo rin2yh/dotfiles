@@ -31,7 +31,6 @@
       "claude"
       "discord"
       "fuwari"
-      "ghostty"
       "notion"
       "orbstack"
       "raycast"
