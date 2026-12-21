@@ -84,8 +84,7 @@ in
     ".claude/agents".source = config.lib.file.mkOutOfStoreSymlink "${dotfiles}/claude/agents";
 
     # Pi
-    ".pi/agent/models.json".source =
-      config.lib.file.mkOutOfStoreSymlink "${dotfiles}/pi/models.json";
+    ".pi/agent/models.json".source = config.lib.file.mkOutOfStoreSymlink "${dotfiles}/pi/models.json";
     ".pi/agent/settings.json".source =
       config.lib.file.mkOutOfStoreSymlink "${dotfiles}/pi/settings.json";
     ".pi/agent/models-store.json".text = "{}\n";
