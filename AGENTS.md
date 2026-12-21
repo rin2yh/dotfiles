@@ -19,12 +19,18 @@
 
 ## 開発ルール
 
-- タスク終了前に各プロジェクトに存在する`lint`と`format`、`test`などCIに関するコマンドを実行する
+- タスク終了前に、プロジェクトのCI用コマンド（`lint`、`format`、`test`など）を実行する
 - utilsフォルダ、ファイルの作成は禁止
+
+## 設定の反映
+
+- `home/home.nix` で `mkOutOfStoreSymlink` を使って張ったファイルは、リンクを辿るとこのリポジトリのファイルそのものになる。編集した時点で反映されるので、`darwin-rebuild switch` は要らない
+- `~/.claude/settings.json` のようにリンク先が nix store に見えても、それだけで rebuild が必要と判断しない。`realpath` で最終的なリンク先を確かめる
+- rebuild が要るのは、`.nix` を変えたときと、`mkOutOfStoreSymlink` を使わずに張ったファイルを変えたときだけ
 
 ## GitHub Actions dependencies
 
-- Keep remote GitHub Actions references on version tags and record their verified commits in `.github/workflows/actions.lock`.
-- After adding, removing, or changing a remote `uses:` reference, install the GitHub CLI extension once with `gh extension install github/gh-actions-lock`, then run `gh actions-lock` and `gh actions-lock --verify` from the repository root.
+- Keep remote GitHub Actions references on version tags. Record their verified commits in `.github/workflows/actions.lock`.
+- Install the GitHub CLI extension once with `gh extension install github/gh-actions-lock`. When you add, remove or change a remote `uses:` reference, regenerate the lockfile. Run `gh actions-lock` and then `gh actions-lock --verify` from the repository root.
 - Do not edit `actions.lock` by hand; regenerate it with `gh actions-lock`.
-- Renovate's `github-actions` manager is disabled because it updates workflow references without regenerating `actions.lock`. Update Action versions and the lockfile together by hand.
+- Renovate's `github-actions` manager is disabled. It updates workflow references without regenerating `actions.lock`. Update Action versions and the lockfile together by hand.
