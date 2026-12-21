@@ -97,7 +97,6 @@ in
     "starship.toml".source = config.lib.file.mkOutOfStoreSymlink "${dotfiles}/starship/starship.toml";
     "textlint".source = config.lib.file.mkOutOfStoreSymlink "${dotfiles}/textlint";
     "fastfetch".source = config.lib.file.mkOutOfStoreSymlink "${dotfiles}/fastfetch";
-    "ghostty".source = config.lib.file.mkOutOfStoreSymlink "${dotfiles}/ghostty";
     "rex/init.lua".source = config.lib.file.mkOutOfStoreSymlink "${dotfiles}/rex/init.lua";
   };
 

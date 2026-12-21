@@ -18,7 +18,7 @@ read -r user dotfiles_dir <<< "$(
   nix eval --raw --file $dirs[head]/machine.nix --apply 'm: "${m.username} ${m.dotfilesDir}"'
 )"
 
-# ログインシェル: Ghosttyのタブと同じ条件（SHLVL=1 になり fastfetch も実行される）
+# ログインシェル: ターミナルのタブと同じ条件（SHLVL=1 になり fastfetch も実行される）
 # サブシェル: nvimのターミナルなど
 typeset -A shells=(
   login 'env TERM=xterm-256color SHLVL=0 zsh -il'
@@ -26,7 +26,7 @@ typeset -A shells=(
 )
 metrics=(login sub)
 typeset -A labels=(
-  login 'ログインシェル（Ghosttyのタブ相当）'
+  login 'ログインシェル（ターミナルのタブ相当）'
   sub 'サブシェル（nvimのターミナルなど）'
 )
 
