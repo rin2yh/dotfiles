@@ -2,7 +2,7 @@ name: zsh startup
 
 on:
   pull_request:
-    branches: [main, for-business]
+    branches: [main]
     # zshの起動に関係しないことが明らかなものだけ除外し、それ以外はすべて計測する
     paths:
       - "**"

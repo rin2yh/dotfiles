@@ -2,7 +2,7 @@ name: nvim startup
 
 on:
   pull_request:
-    branches: [main, for-business]
+    branches: [main]
     # nvim本体（nixpkgs）とその設定、計測スクリプトに関係する変更だけ計測する
     paths:
       - "flake.lock"
