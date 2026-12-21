@@ -5,7 +5,7 @@ rex.bind("alt+cmd+right", "client.tab.next")
 rex.bind("alt+cmd+left", "client.tab.previous")
 rex.bind("cmd+l", "com.superlogical.terminal.clear")
 
-local version = "v0.4.0"
+local version = "v0.5.0"
 local root = os.getenv("HOME") .. "/.local/share/rex/plugins/rex-plugins"
 if not io.open(root) then
   rex.exec({
