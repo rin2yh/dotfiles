@@ -81,10 +81,26 @@
               mise_bin="''${MISE_INSTALL_PATH:-$HOME/.local/bin/mise}"
               if [ -x "$mise_bin" ]; then
                 echo "==> mise is already installed: $("$mise_bin" --version)"
-                exit 0
+              else
+                echo "==> Installing mise to $mise_bin..."
+                ${pkgs.curl}/bin/curl -fsSL https://mise.run | MISE_INSTALL_PATH="$mise_bin" /bin/sh
               fi
-              echo "==> Installing mise to $mise_bin..."
-              ${pkgs.curl}/bin/curl -fsSL https://mise.run | MISE_INSTALL_PATH="$mise_bin" /bin/sh
+
+              # zsh の補完関数を .zshrc の fpath に置く。中身が変わったときだけ差し替え、
+              # 新しい補完関数を拾えるよう compinit のダンプを消す。
+              comp_dir="''${XDG_DATA_HOME:-$HOME/.local/share}/zsh/site-functions"
+              comp_file="$comp_dir/_mise"
+              mkdir -p "$comp_dir"
+              tmp=$(mktemp "$comp_dir/_mise.XXXXXX")
+              trap 'rm -f "$tmp"' EXIT
+              "$mise_bin" completion zsh >"$tmp"
+              if cmp -s "$tmp" "$comp_file"; then
+                echo "==> mise zsh completion is up to date: $comp_file"
+              else
+                mv -f "$tmp" "$comp_file"
+                rm -f "''${ZDOTDIR:-$HOME}/.zcompdump"
+                echo "==> Installed mise zsh completion to $comp_file"
+              fi
             ''}";
           };
 
