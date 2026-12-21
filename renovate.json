@@ -46,9 +46,5 @@
   ],
   "nix": {
     "enabled": true
-  },
-  "baseBranchPatterns": [
-    "main",
-    "for-business"
-  ]
+  }
 }
