@@ -157,34 +157,6 @@
             "timeout": 5
           }
         ]
-      },
-      {
-        "hooks": [
-          {
-            "type": "command",
-            "command": "test ! -x \"$HOME/workspace/rex-plugins-model-status/lua/pane_picker/model-status.sh\" || bash \"$HOME/workspace/rex-plugins-model-status/lua/pane_picker/model-status.sh\""
-          }
-        ]
-      }
-    ],
-    "PostModelSwitch": [
-      {
-        "hooks": [
-          {
-            "type": "command",
-            "command": "test ! -x \"$HOME/workspace/rex-plugins-model-status/lua/pane_picker/model-status.sh\" || bash \"$HOME/workspace/rex-plugins-model-status/lua/pane_picker/model-status.sh\""
-          }
-        ]
-      }
-    ],
-    "SessionEnd": [
-      {
-        "hooks": [
-          {
-            "type": "command",
-            "command": "test ! -x \"$HOME/workspace/rex-plugins-model-status/lua/pane_picker/model-status.sh\" || bash \"$HOME/workspace/rex-plugins-model-status/lua/pane_picker/model-status.sh\""
-          }
-        ]
       }
     ]
   },
