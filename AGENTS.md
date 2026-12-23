@@ -1,15 +1,8 @@
 # Agent Instructions
 
-## Skills
-
-- リクエストに関連するスキルのSKILL.mdを**必ず読んでから**作業を開始する。システムプロンプトのavailable_skills一覧は目次であり、詳細はSKILL.mdファイルに含まれる。
-- スキル一覧に`skill-creator`がある場合は、スキル作成・修正のタスクで必ず読む。
-
 ## AI文体チェック
 
-- 応答の終了時に`update-ai-tone-dict`スキルを適用して、AIっぽい表現がないか確認する
-- ファイル編集後は`update-ai-tone-dict`スキルを適用して、コメントやドキュメントの文体を確認する
-- GitHub関連の作業では`update-ai-tone-dict`スキルを適用して、PR説明文やコミットメッセージを確認する
+- `gh` でPRやIssueを投稿する前に、本文を`~/.config/textlint/lint.sh`で検査する。フックは`gh`での投稿を検査しない
 
 ## 会話ルール
 

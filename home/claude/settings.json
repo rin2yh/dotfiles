@@ -197,7 +197,11 @@
     }
   },
   "language": "日本語",
-  "effortLevel": "high",
+  "modelSettings": {
+    "claude-opus-5-6": {
+      "effortLevel": "medium"
+    }
+  },
   "showClearContextOnPlanAccept": true,
   "autoUpdatesChannel": "latest",
   "tui": "fullscreen",
