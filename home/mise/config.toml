@@ -1,5 +1,6 @@
 [tools]
-"aqua:anthropics/claude-code" = "latest"
+# TODO: 一時的に緩めている。戻すときはこの行を "latest" だけに戻す
+"aqua:anthropics/claude-code" = { version = "latest", minimum_release_age = "0d" }
 "aqua:marp-team/marp-cli" = "4.5.1"
 # Use mo's GitHub release because its module archive omits embedded assets.
 # Its HTTP traffic is loopback-only.
@@ -9,7 +10,7 @@
 "github:zizmorcore/zizmor" = "1.33.1"
 "github:sago35/tinygo-autocmpl" = "0.8.0"
 "github:sivchari/golance" = "0.7.24"
-"github:gopherconjp/discord-agent" = "0.1.0"
+"github:gopherconjp/assie" = "0.7.4"
 node = "latest"
 "npm:ccusage" = "latest"
 "npm:textlint" = "16.1.4"
