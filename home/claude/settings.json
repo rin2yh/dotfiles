@@ -76,7 +76,6 @@
     ],
     "defaultMode": "auto"
   },
-  "model": "opus[1m]",
   "skillOverrides": {
     "github-pr-review-replies": "off",
     "preview": "off",
