@@ -14,8 +14,8 @@ description: Claude Code と pi で共用する GitHub CLI 公式スキルを導
 {"name":"gh-official","description":"Official GitHub CLI skills"}
 JSON
 
-  gh skill install cli/cli gh@v2.106.1 --dir "$bundle/skills"
-  gh skill install cli/cli gh-skill@v2.106.1 --dir "$bundle/skills"
+  gh skill install cli/cli gh@v2.107.0 --dir "$bundle/skills"
+  gh skill install cli/cli gh-skill@v2.107.0 --dir "$bundle/skills"
   gh skill install github/gh-stack gh-stack@v0.3.0 --dir "$bundle/skills"
   gh skill install github/gh-actions-lock gh-actions-lock@v0.4.1 --dir "$bundle/skills"
   gh skill install github/gh-pr-artifact gh-pr-artifact@v0.5.1 --dir "$bundle/skills"
