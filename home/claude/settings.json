@@ -170,6 +170,7 @@
     "example-skills@anthropic-agent-skills": true,
     "chrome-devtools-mcp@claude-plugins-official": true,
     "general-skills@rin2yh-plugins": true,
+    "meta-skills@rin2yh-plugins": true,
     "document-skills@anthropic-agent-skills": true,
     "rex-shogun@rin2yh-plugins": true,
     "yomiyasu@yomiyasu": true,
