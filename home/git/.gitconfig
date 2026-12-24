@@ -1,8 +1,6 @@
 [user]
 	name = rin2yh
 	email = hyuki749@gmail.com
-[url "git@github.com:uzuPJ/"]
-	insteadOf = https://github.com/uzuPJ/　
 [alias]
 	br=branch
 	brd=branch -d
