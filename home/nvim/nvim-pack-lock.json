@@ -33,7 +33,7 @@
       "src": "https://github.com/folke/ts-comments.nvim"
     },
     "vimdoc-ja": {
-      "rev": "23bb2bcc8b4fdb90c126a01967fc29e22b516bbd",
+      "rev": "ce6b8e31b06ece5d372e54829a70fd53500af6a0",
       "src": "https://github.com/vim-jp/vimdoc-ja"
     }
   }
