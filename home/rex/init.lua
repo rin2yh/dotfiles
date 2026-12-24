@@ -4,7 +4,7 @@ rex.bind("alt+cmd+right", "client.tab.next")
 rex.bind("alt+cmd+left", "client.tab.previous")
 rex.bind("cmd+l", "com.superlogical.terminal.clear")
 
-local version = "v0.5.0"
+local version = "v0.6.0"
 local root = os.getenv("HOME") .. "/.local/share/rex/plugins/rex-plugins"
 if not io.open(root) then
   rex.exec({
@@ -25,5 +25,11 @@ require("rex_pack").setup({
     rev = version,
     main = "pane_picker",
     opts = { open_key = "cmd+p" },
+  },
+  {
+    "git@github.com:rin2yh/rex-plugins.git",
+    rev = version,
+    main = "claude_launcher",
+    opts = { tab_key = "cmd+i" },
   },
 })
