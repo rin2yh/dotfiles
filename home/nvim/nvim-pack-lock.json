@@ -1,7 +1,7 @@
 {
   "plugins": {
     "marp.nvim": {
-      "rev": "695a1174024dc063523cc4e54dcab65ca3ebce69",
+      "rev": "d32ec9baed1db226921309415ba9430b7576fa04",
       "src": "https://github.com/nwiizo/marp.nvim"
     },
     "mini.nvim": {
