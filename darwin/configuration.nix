@@ -109,9 +109,11 @@
           DSDontWriteNetworkStores = true;
           DSDontWriteUSBStores = true;
         };
-        # Rex: init.lua has no font setting; the default size lives in app defaults
+        # Rex: init.lua cannot set these; they live in app defaults
         "com.superlogical.rex" = {
           "Workspace.terminalFontPointSize" = 18.0;
+          # Option sends Alt on every layout; Automatic does so only on U.S. layouts, not ABC
+          "Workspace.terminalOptionKeyBehavior" = "actsAsAlt";
         };
       };
     };
