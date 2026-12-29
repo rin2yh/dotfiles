@@ -33,7 +33,7 @@ require("rex_pack").setup({
     opts = {
       apps = {
         claude = { tab_key = "cmd+i", split_key = "cmd+shift+i" },
-        lazygit = { tab_key = "cmd+b", split_key = "cmd+shift+b" },
+        lazygit = { tab_key = "cmd+g", split_key = "cmd+shift+g" },
         nvim = { command = "nvim .", tab_key = "cmd+e", split_key = "cmd+shift+e" },
       },
     },
