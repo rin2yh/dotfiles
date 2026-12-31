@@ -6,7 +6,7 @@
 # Its HTTP traffic is loopback-only.
 "github:k1LoW/mo" = "v1.8.2"
 "github:cli/cli" = "2.107.0"
-"github:rin2yh/im-alter" = "v0.2.0"
+"github:rin2yh/im-alter" = "v0.2.1"
 "github:zizmorcore/zizmor" = "1.33.1"
 "github:sago35/tinygo-autocmpl" = "0.8.0"
 # TODO: import なしの標準ライブラリ補完を使うため main のコミットに固定している。v0.7.25 が出たら "github:sivchari/golance" に戻す
