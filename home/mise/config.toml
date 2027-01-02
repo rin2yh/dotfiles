@@ -15,7 +15,7 @@
 node = "latest"
 flutter = "3.50.4"
 "npm:ccusage" = "latest"
-"npm:textlint" = "16.1.4"
+"npm:textlint" = "16.2.2"
 "npm:textlint-rule-prh" = "6.1.1"
 "npm:textlint-rule-preset-ja-technical-writing" = "12.1.0"
 "aqua:earendil-works/pi" = "latest"
